@@ -1,0 +1,474 @@
+Here is the structured text extracted from the provided PDF:
+
+### File 5: `Selfe care and physical health TODO list.pdf`
+
+#### Page 1
+```text
+===== Page 1 =====
+
+[Image]
+Self care/Physic. 
+Sunday, December 6, 2026 
+Can you handle Complex tasks? Long study hrs? Pain?
+0 of 2 • 📝 Tomorrow 📝 
+[Image]
+○ yes even i handled today. 
+○ no i felt behind. 
+Can you think clearly? deeply? quickly? faster? smoother? sharper?
+0 of 2 
+○ yes 
+○ no, but why? 
+Tried to not fight over little-little noise, someone's bad words etc.
+0 of 2 • 📝 Tomorrow 📝 
+[Image]
+○ Yes 
+○ NO 
+Peaceful Heart feels better good happy joy, cheerful. 
+0 of 2 • 📝 Tomorrow 📝 
+○ true 
+○ not today. 
+Today were you being Assertive? means calm &&& aggressive? and handled challenges correctly.
+0 of 4 • 📝 Tomorrow 📝 
+[Image]
+○ yes 
+○ no 
+○ 50% 
+○ 100% 
+Did not eaten Unhealthy food just because of cravings or genuinely.
+0 of 2 • 📝 Tomorrow 📝 
+[Image]
+○ Yes not junk. 
+○ No i eaten junk 
+[Image]
+```
+
+#### Page 2
+```text
+===== Page 2 =====
+
+[Image]
+Self care/Physic. 
+Sunday, December 6, 2026 
+hygiene maintain?
+0 of 2 
+yes 
+no 
+I Cleaned My Environment or maintained clean. 
+0 of 5 • Tomorrow 
+yes 
+no 
+100% 
+50% 
+80% 
+Baht, Brush, Clean cloths. 
+0 of 2 
+Yes 
+no 
+Meditaion 5MIN 
+0 of 2 • Tomorrow 
+yes 
+no 
+Learn to Stay Calm. 
+0 of 7 • Tomorrow 
+10 min listen audio 
+Tried 10% 
+20% 
+50% 
+80% 
+[Image]
+```
+
+#### Page 3
+```text
+===== Page 3 =====
+
+[Image]
+Self care/Physic. 
+Sunday, December 6, 2026 
+○ 100% 
+○ 100%++ elite level. 
+○ Exercise, running 10 min to 30 min. 
+0 of 9 • Tomorrow 
+○ 10 min running timer. 
+○ 5 min to 30 min exercise. 
+○ 0% 
+○ 50% 
+○ 80% 
+○ 100% full potential unlocked 
+○ 100%+++ greatness achieved. 
+○ No, i procrastinated. 
+○ Yes, i did it. 
+Completed 
+○ Exercise, running 10 min to 30 min. 
+○ My Day • 1 of 7 • Today 
+○ 10 min running timer.
+```
+
+#### Page 4
+```text
+===== Page 4 =====
+
+[NO TEXT]
+Self care/Physic.
+Sunday, December 6, 2026
+○ 10 min listen audio
+√ Tried 10%
+○ 20%
+○ 50%
+○ 80%
+○ 100%
+○ 100%++ elite level.
+Meditation 5MIN
+My Day • 1 of 2 • Today
+yes
+no
+I Cleaned My Environment or maintained clean.
+My Day • 2 of 5 • Today
+yes
+no
+○ 100%
+○ 50%
+√ 80%
+Did not eaten Unhealthy food just because of cravings or genuinely.
+My Day • 1 of 2 • Today
+√ Yes not junk.
+○ No i eaten junk
+Today were you being Assertive? means calm && aggressive? and handled challenges correctly.
+My Day • 2 of 4 • Today
+yes
+#
+Printed with Microsoft To Do
+4/5
+```
+
+#### Page 5
+```text
+===== Page 5 =====
+
+[NO TEXT]
+Self care/Physic.
+Sunday, December 6, 2026
+○ no
+50%
+100%
+Peaceful Heart feels better good happy joy, cheerful.
+My Day • 1 of 2 • Today
+true
+not today.
+Tried to not fight over little-little noise, someone's bad words etc.
+My Day • 1 of 2 • Today
+Yes
+○ NO
+Can you handle Complex tasks? Long study hrs? Pain?
+My Day • 1 of 2 • Today
+○ yes even i handled today.
+no i felt behind.
+Mountain climbing.
+My Day • Today
+◀
+Printed with Microsoft To Do
+5/5
+```
+Extracted text, organized by PDF and page. Line breaks and symbols are preserved as closely as possible. `[Image]` marks non-text image elements.
+
+### File 1: `Accountability of self TODO list..pdf`
+
+#### Page 1
+```text
+===== Page 1 =====
+
+Accountability
+Sunday, December 6, 2026
+LIST ALL WHAT YOU DID IN ONE SENTENCE IN THIS TAKS STEPS.
+0 of 4 • Tomorrow
+1. Solved dsa
+2. read OS/Bash
+Created this todo lists.
+Nothing else. did very less today.
+Are you a good person? don't entertain social media reels and become a monster( a monster can't control his own my mind, though it will have power, but power fears from bigger power. But a good person fears no body.
+Tomorrow
+Do you spoke truth? or lie
+Worked on fears? conquered any? even little one.
+0 of 2 • Tomorrow
+yes
+no
+Marked all tasks? Yes/No
+0 of 2 • Tomorrow
+yes, and i feel good, whatever the day looks like winner or loser but i am accountable, and die trying, never give up. always trying to become 1% better every day.
+no, no time or busy will do tommorow
+No shallow learning.
+0 of 7 • Tomorrow
+Yes i learned deeply.
+No i switched too quickly.
+10%
+50%
+80%
+◀
+Printed with Microsoft To Do
+1/3
+```
+
+#### Page 2
+```text
+===== Page 2 =====
+
+Accountability
+Sunday, December 6, 2026
+100%
+100%+++ elite level of knowledge.
+Get ALL the tasks DONE and then for rest WHOLE DAY work on ONE SINGLE thing.
+0 of 5 • Tomorrow
+20% done?
+50% done?
+80% done?
+100%
+100%+++ did more on single then.
+Completed
+Get ALL the tasks DONE and then for rest WHOLE DAY work on ONE SINGLE thing.
+My Day • 1 of 4 • Today
+20% done?
+50% done?
+80% done?
+100%
+Marked all tasks? Yes/No
+※ My Day • 1 of 2 • Today
+yes, and i feel good, whatever the day looks like winner or loser but i am accountable, and die trying, never give up. always trying to become 1% better every day.
+no, no time or busy will do tommorow
+No shallow learning.
+※ My Day • 2 of 7 • Today
+Yes i learned deeply.
+No i switched too quickly.
+10%
+◀
+Printed with Microsoft To Do
+2/3
+```
+
+#### Page 3
+```text
+===== Page 3 =====
+
+Accountaibility
+Sunday, December 6, 2026
+○ 50%
+○ 80%
+○ 100%
+○ 100%+++ elite level of knowledge.
+Worked on fears? conquered any? even little one.
+My Day • 1 of 2 • Today
+○ yes
+no
+Are you a good person? don't entertain social media reels and become a monster( a monster can't control his own my mind, though it will have power, but power fears from bigger power. But a good person fears no body.
+My Day • Today
+LIST ALL WHAT YOU DID IN ONE SENTENCE IN THIS TAKS STEPS.
+My Day • √ 4 of 4 • Today
+1. Solved dsa
+2. read OS/Bash
+Created this todo lists.
+Nothing else. did very less today.
+Printed with Microsoft To Do
+3/3
+```
+
+---
+
+### File 2: `Future TODO list.pdf`
+
+#### Page 1
+```text
+===== Page 1 =====
+
+[Image]
+Future 
+Sunday, December 6, 2026 
+○ Do some work in edge ai, or systems ai from deep seek or gpt
+0 of 5 • ☐ Tomorrow ☐ 
+○ yes done. 
+○ no too busy. 
+○ forget? 
+○ just don't wanted to be distracted 
+○ focused on one thing 
+○ Prepare for future failures(interview, or new job trend) be adaptable.
+0 of 2 • ☐ Tomorrow ☐ 
+○ yes seen around it. 
+○ no 
+[Image]
+```
+
+---
+
+### File 3: `Study TODO list.pdf`
+
+#### Page 1
+```text
+===== Page 1 =====
+
+[Image]
+Study 
+Sunday, December 6, 2026 
+Aptitude practice 1:30 hrs 
+0 of 7 • Tomorrow ☐ • Tomorrow 
+[Image]
+○ 0% 
+○ 10% 
+○ 30% 
+○ 50% 
+○ 80% 
+○ 100% 
+○ 100+++ 
+Practice any one fear for 30MIN. 
+0 of 24 • Tomorrow ☐ 
+[Image]
+○ 0% no time, busy. 
+○ 10% Tried 
+○ 50% Done 
+○ 80% 
+○ 100% 
+○ 100%++++ 
+○ python syntax and libraries in cv 
+○ lc hard q try 
+○ docker 
+○ backend/server knowledge 
+○ exception handling 
+○ writing skeletons of any code impl 
+○ interview sprint 1hr practice 
+○ frontend one component at a time 
+[Image]
+Printed with Microsoft To Do 
+1/7
+```
+
+#### Page 2
+```text
+===== Page 2 =====
+
+[Image]
+Study 
+Sunday, December 6, 2026 
+○ english 
+○ communication skills 
+○ Resume 
+○ Portfolio 
+○ personal website 
+○ Networking people 
+○ Research companies visiting campus 
+○ Try practicing in blank no internet 
+○ Security, auth. 
+○ SQL, database 
+OS 1hr 
+0 of 12 • Tomorrow 
+○ Learn shell(bash + power shell) 
+○ learn assembly 
+○ Learn Linker script 
+○ Read OS wiki. 
+○ Read about UEFI 
+○ 0% 
+○ 10% 
+○ 30% 
+○ 50% 
+○ 80% 
+○ 100% 
+○ 100%+++ 
+[Image]
+```
+Here is the structured text extracted from the new PDF:
+
+### File 4: `Rules of my life TODO list..pdf`
+
+#### Page 1
+```text
+===== Page 1 =====
+
+Rules of my life.
+Sunday, December 6, 2026
+Do you embrace PAIN Today? and sharpen into a blade and then cut through everything that stunts in your way?
+My Day • 0 of 2 • Today
+○ YES i love pain
+No i scared of it, afraid of it, weak
+The goal is not to be perfect every day, it is like if you think you did good more then >50% today, then you win, less then <50% then lost.
+My Day • Today
+Unfocused today? Go, practice meditation.
+My Day • 0 of 2 • Today
+○ yes did
+○ not did i just stared at screen
+Are you trying to be lazy Today? to get away form pain?, failure? fear? afraid? trying to make yourself great because you are better then 2 people?
+My Day • 0 of 2 • Today
+○ No, i was not lazy today.
+○ Yes, i fucked my own life.
+Today, Don't allow any triggers( music, music-thumbnails, hostel people, colony people, college people, home people) that leads you to Self-Destruction.
+My Day • 0 of 2 • Today
+○ i crushed them
+○ they crushed me, failed loser.
+Don't relate calmness from rest or relax, calmness means think deeply and clearly 0 of 2 • Tomorrow
+○ Yaa i understood and did not related.
+○ No i related and faked myself.
+4 AM wake up. And Then Nothing can stop you from growing.
+0 of 3 • Tomorrow • Tue, 8 Dec
+Printed with Microsoft To Do
+1/3
+```
+
+#### Page 2
+```text
+===== Page 2 =====
+
+Rules of my life.
+Sunday, December 6, 2026
+○ I did it. i am ruthless + calm.
+○ Not, i was weak and lazy, giving excuse
+○ Woke up before alarm?
+Are you a winner Today? can you believe it from honesty?
+My Day • 0 of 2 • Today
+○ Yes
+○ No
+Are you a loser? Today?
+My Day • 0 of 2 • Today
+○ Yes 50% above
+○ No less then 50%
+Today, Are you serious about your life or just working to show off? or to prove people you are not dumb or loser?
+My Day • 0 of 2 • Today
+○ Yes serious.
+○ No i am a fake person. A bitch
+Did you worked enough today?? i ask you the Jeet, tell me honestly did you worked? really? how much harder you worked? and how much could done more?
+My Day • 0 of 2 • Today
+○ Yes worked hard today.
+○ No i was lazy i am loser
+Do you wanna be BITCH today? you walk around whole day and you know you can do it! but you don't?
+My Day • 0 of 2 • Today
+○ No i did all what i should.
+○ Yes i failed! i nudged myself.
+◀
+Printed with Microsoft To Do
+2/3
+```
+
+#### Page 3
+```text
+===== Page 3 =====
+
+Rules of my life. 
+Sunday, December 6, 2026 
+Today Failure is not an option okay jeet, work harder, yaa i know it sucks some times and you jsut want to relax, dont do that. 
+My Day • 0 of 2 
+Yes i worked hard and won today. 
+No i just Not worked hard, i was lazy 
+Today You have only 151 Days remaining. If you let time past then regret whole life. remember that, use this time, grind every single day, and earn money. else regret whole life. 
+My Day • 0 of 2 • Today 
+Yes i remember it. 
+No i fake myself that i have more time. 
+Life is balance, 50% calmness and 50% aggression is imp too.
+Tomorrow 
+Today Don't try to give up, try to push forward, if tiered then don't give up, instead do some physical work get aggression and embrace the pain of head-ach & work 
+My Day • 0 of 2 • Today 
+i did not give up. 
+i gave up, i am loser. 
+Today If tiered then Do physical work(like running, strength training) AND Then take cold shower.
+0 of 2 • Tomorrow 
+Yes i did physical work, and then mental work 
+No i tried to directly do mental work and i failed and fucked my day. 
+Today Don't lay down in day time(Not in bed, Not in chain, Not in GROUND) NO means no.
+0 of 2 • Tomorrow 
+Yaa i did not laying down in bed. 
+I lost! others can defeat me, i am weak. 
+[Image]
+```
